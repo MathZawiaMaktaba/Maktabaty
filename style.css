@@ -174,7 +174,7 @@ body {
 }
 
 .hero-logo {
-  width:220px
+  width:220px;
   height: auto;
   object-fit: contain;
   display: block;
