@@ -15,29 +15,29 @@ const shelves = [
     { title: "جبر المجرد", color: "#4A7FB0", text: "#222222", cover: "Untitled301_20261224154113.jpg" },
   ],
   [
-    { title: "علم الرياضيات", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff" },
-    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff" },
-    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6" },
-    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff" }
+    { title: "علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg" },
+    { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
+    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6", cover: "Untitled223.jpg" },
+    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff", cover: "Untitled223.jpg" }
   ],
   [
-    { title: "الجبر الحديث", color: "#7209b7", text: "#ffffff" },
-    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff" },
-    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111" },
-    { title: "الجبر المجرد", color: "#780000", text: "#ffffff" },
-    { title: "الاحصاء", color: "#003049", text: "#ffffff" }
+    { title: "الجبر الحديث", color: "#7209b7", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled223.jpg" },
+    { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "الاحصاء", color: "#003049", text: "#ffffff", cover: "Untitled223.jpg" }
   ],
   [
-    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff" },
-    { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff" },
-    { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6" },
-    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff" }
+    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
+    { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6", cover: "Untitled223.jpg" },
+    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff", cover: "Untitled223.jpg" }
   ],
   [
-    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff" }
+    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
+    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff", cover: "Untitled223.jpg" }
   ],
 ];
 
