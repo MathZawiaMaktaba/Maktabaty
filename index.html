@@ -1,89 +1,37 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>مكتبتي</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; background-color: #f4f6f8; color: #1f2937; line-height: 1.7; padding: 20px; }
-    .container { max-width: 960px; margin: 24px auto; background: #ffffff; border-radius: 16px; padding: 28px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06); }
-    header { border-bottom: 1px solid #e5e7eb; padding-bottom: 18px; margin-bottom: 26px; }
-    h1 { font-size: 2rem; color: #111827; margin-bottom: 6px; }
-    .subtitle { color: #4b5563; }
-    h2.section-title { font-size: 1.35rem; color: #111827; margin: 24px 0 14px; }
-    .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .book-card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; background: #fafafa; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
-    .book-tag { display: inline-block; font-size: 0.8rem; background: #e5e7eb; color: #1f2937; padding: 2px 10px; border-radius: 999px; margin-bottom: 6px; }
-    .book-card h3 { font-size: 1.1rem; color: #111827; margin-bottom: 4px; }
-    .book-card p { font-size: 0.93rem; color: #4b5563; }
-    .book-link { align-self: flex-start; text-decoration: none; font-size: 0.9rem; font-weight: 600; color: #111827; border-bottom: 2px solid #111827; padding-bottom: 2px; }
-    .notes-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-    .note-box { border: 1px dashed #cbd5e1; border-radius: 12px; padding: 16px; background: #fcfcfd; }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>مكتبتي</h1>
-      <p class="subtitle">فهرس الكتب، المراجع الجامعية، والملخصات في مكان واحد.</p>
-    </header>
 
-    <section aria-labelledby="books-heading">
-      <h2 id="books-heading" class="section-title">قسم الكتب</h2>
-      <div class="books-grid">
-        <article class="book-card">
-          <div>
-            <span class="book-tag">تحليل حقيقي</span>
-            <h3>Principles of Mathematical Analysis</h3>
-            <p>مرجع أساسي للنهايات، الاتصال، والتكامل في الفضاءات المترية.</p>
-          </div>
-          <a class="book-link" href="#" target="_blank" rel="noopener">رابط الكتاب</a>
-        </article>
+  <header>
+    <h1>مكتبتي</h1>
+    <p>اضغطي على أي كتاب لفتح الغلاف والتفاصيل</p>
+  </header>
 
-        <article class="book-card">
-          <div>
-            <span class="book-tag">تحليل دالي</span>
-            <h3>Introductory Functional Analysis</h3>
-            <p>فضاءات هيلبرت، المؤثرات الخطية، والأسس التطبيقية.</p>
-          </div>
-          <a class="book-link" href="#" target="_blank" rel="noopener">رابط الكتاب</a>
-        </article>
+  <!-- هنا رح تنبني الـ 4 رفوف تلقائياً -->
+  <main id="bookshelf" class="bookshelf"></main>
 
-        <article class="book-card">
-          <div>
-            <span class="book-tag">إحصاء</span>
-            <h3>أساسيات الإحصاء والاحتمالات</h3>
-            <p>توزيعات احتمالية، اختبارات الفرضيات، وتمارين محلولة.</p>
-          </div>
-          <a class="book-link" href="#" target="_blank" rel="noopener">رابط الكتاب</a>
-        </article>
-
-        <article class="book-card">
-          <div>
-            <span class="book-tag">معادلات تفاضلية</span>
-            <h3>المعادلات التفاضلية وتطبيقاتها</h3>
-            <p>طرق الحل، تحويلات لابلاس، ونماذج متقدمة.</p>
-          </div>
-          <a class="book-link" href="#" target="_blank" rel="noopener">رابط الكتاب</a>
-        </article>
+  <!-- نافذة عرض غلاف الكتاب عند الضغط عليه -->
+  <div id="bookModal" class="modal">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">&times;</button>
+      <div id="modalCover" class="book-cover-preview">
+        <span id="modalShelf"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalAuthor"></p>
       </div>
-    </section>
-
-    <section aria-labelledby="notes-heading">
-      <h2 id="notes-heading" class="section-title">الملخصات والروابط</h2>
-      <div class="notes-list">
-        <div class="note-box">
-          <h3>ملخصات المحاضرات</h3>
-          <p>أضيفي هنا روابط ملفات PDF أو مجلد Google Drive.</p>
-        </div>
-        <div class="note-box">
-          <h3>بنك الأسئلة</h3>
-          <p>مسائل مراجعة وتمارين لكل فصل دراسي.</p>
-        </div>
+      <div class="modal-info">
+        <p id="modalDesc"></p>
+        <a id="modalLink" href="#" target="_blank" class="open-btn">فتح الكتاب</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
-
