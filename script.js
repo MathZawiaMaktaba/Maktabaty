@@ -1,7 +1,7 @@
 // عدّلي هنا أسماء الكتب ودرجات الألوان (4 رفوف × 5 كتب = 20 كتاب)
 const shelves = [
   [
-    { title: "الميكانيكا المتوسطة", color: "#c9aa6b", text: "#2c2214", cover: "https://github.com/MathZawiaMaktaba/Maktabaty/blob/99ed97e2523d9d31ffb916271e1556259699860d/Untitled223.jpg" },
+    { title: "الميكانيكا المتوسطة", color: "#c9aa6b", text: "#2c2214", cover: "Untitled223.jpg" },
     { title: "المدخل لطرق التدريس", color: "#6f8d9c", text: "#ffffff", cover: "Untitled222.jpg" },
     { title: "توبولوجيا الاعداد", color: "#4e7d65", text: "#f7f3e3", cover: "Untitled223.jpg" },
     { title: "ABSTRACT ALGEBRA", color: "#c9aa6b", text: "#ffffff", cover: "Screenshot_20261223_210932_Chrome.png" },
