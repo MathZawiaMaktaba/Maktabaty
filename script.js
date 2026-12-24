@@ -11,7 +11,7 @@ const shelves = [
     { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff" ,cover: "https://raw.githubusercontent.com/MathZawiaMaktaba/Maktabaty/refs/heads/main/1798116946749.jpg" },
     { title: "الرياضة ٢", color: "#E5C38A", text: "#2b1d12" ,cover: "https://github.com/MathZawiaMaktaba/Maktabaty/blob/main/1798117988921.jpg" },
     { title: "جبر المصفوفات", color: "#6b705c", text: "#ffffff" },
-    { title: "جبر المجرد", color: "#a5a58d", text: "#222222" cover: "https://github.com/MathZawiaMaktaba/Maktabaty/blob/a84c50b2ca8509c131f2d446511d612a05b22962/Untitled301_20261224154113.jpg" },,
+    { title: "جبر المجرد", color: "#a5a58d", text: "#222222" cover: "book.jpg" },,
     { title: "كتاب 10", color: "#4a4e69", text: "#ffffff" }
   ],
   [
