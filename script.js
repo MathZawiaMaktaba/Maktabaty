@@ -54,8 +54,7 @@ shelves.forEach((books) => {
     const slot = document.createElement("div");
     slot.className = "slot";
     slot.innerHTML = `
-
-      <div class="book-3d">
+       <div class="book-3d">
         <div class="face front" style="background-color:${book.color};">
           ${book.cover ? `<img class="cover" src="${book.cover}" alt="${book.title}" onerror="this.remove()">` : ""}
         </div>
