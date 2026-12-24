@@ -25,7 +25,7 @@ const shelves = [
     { title: "الاحصاء", color: "#7209b7", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled301_20261224213841.jpg" },
     { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled301_20261224213815.jpg" },
-    { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled301_20261224213750.jpg" },
     { title: "تحليل حقيقي ", color: "#003049", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
   [
@@ -33,7 +33,7 @@ const shelves = [
     { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6", cover: "Untitled223.jpg" },
-    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff", cover: "Untitled223.jpg" }
+    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff", cover: "Untitled301_20261224213723.jpg" }
   ],
   [
     { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
