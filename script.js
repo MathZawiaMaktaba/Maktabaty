@@ -44,7 +44,9 @@ shelves.forEach((books) => {
     slot.className = "slot";
     slot.innerHTML = `
       <div class="book-3d">
-        <div class="face front" style="background:${book.color};"></div>
+        <div class="face front" style="background-color:${book.color};">
+          ${book.cover ? `<img class="cover" src="${book.cover}" alt="${book.title}" onerror="this.remove()">` : ""}
+        </div>
         <div class="face back"></div>
         <div class="face spine" style="background:${book.color}; color:${book.text};">
           <span class="spine-text">${book.title}</span>
@@ -52,7 +54,7 @@ shelves.forEach((books) => {
         <div class="face pages"></div>
       </div>
     `;
-
+    
     slot.addEventListener("click", () => {
       const active = slot.classList.contains("active");
       track.querySelectorAll(".slot").forEach((el) => el.classList.remove("active"));
