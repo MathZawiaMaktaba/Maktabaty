@@ -17,8 +17,8 @@ const shelves = [
   [
     { title: "علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg" },
     { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
-    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff", cover: "Untitled223.jpg" },
-    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6", cover: "Untitled223.jpg" },
+    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff", cover: "Untitled301_20261224213955.jpg" },
+    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6", cover: "Untitled301_20261224213936.jpg" },
     { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff", cover: "Untitled223.jpg" }
   ],
   [
