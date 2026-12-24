@@ -23,8 +23,8 @@ const shelves = [
   ],
   [
     { title: "الاحصاء", color: "#7209b7", text: "#ffffff", cover: "Untitled223.jpg" },
-    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled223.jpg" },
-    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled223.jpg" },
+    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled301_20261224213841.jpg" },
+    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled301_20261224213815.jpg" },
     { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "تحليل حقيقي ", color: "#003049", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
