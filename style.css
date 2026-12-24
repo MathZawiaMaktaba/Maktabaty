@@ -1,10 +1,33 @@
 :root {
-  --bg: #D8B98B;
-  --book-w: 190px;
-  --book-h: 265px;
-  --spine-w: 44px;
-  --gap: 14px;
+  --bg: #f5f5dc;
+  --surface: #fbf9f3;
+  --text: #102a43;
+  --muted: #486581;
+  --accent: #0e2439;
+  --border: #dcd5c3;
 }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page,
+.wrapper,
+main {
+  background-color: transparent;
+}
+
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
 
 * {
   box-sizing: border-box;
