@@ -25,7 +25,7 @@ const shelves = [
     { title: "الاحصاء", color: "#E3E3E3", text: "#ffffff", cover: "Untitled301_20261224213657.jpg" },
     { title: "المعادلات التفاضلية التطبيقية", color: "#8F8C80", text: "#ffffff", cover: "Untitled301_20261224213841.jpg" },
     { title: "متغيرات عشوائية", color: "#DBCFD1", text: "#111111", cover: "Untitled301_20261224213815.jpg" },
-    { title: "الجبر المجرد", color: "1874B7", text: "#ffffff", cover: "Untitled301_20261224213750.jpg" },
+    { title: "الجبر المجرد", color: "#1874B7", text: "#ffffff", cover: "Untitled301_20261224213750.jpg" },
     { title: "تحليل حقيقي ", color: "#BE1D25", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
   [
