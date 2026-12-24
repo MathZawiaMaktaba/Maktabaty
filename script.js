@@ -22,7 +22,7 @@ const shelves = [
     { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff" }
   ],
   [
-    { title: "", color: "#7209b7", text: "#ffffff" },
+    { title: "الجبر الحديث", color: "#7209b7", text: "#ffffff" },
     { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff" },
     { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111" },
     { title: "الجبر المجرد", color: "#780000", text: "#ffffff" },
