@@ -11,37 +11,34 @@ const shelves = [
     { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff", cover: "https://raw.githubusercontent.com/MathZawiaMaktaba/Maktabaty/refs/heads/main/1798116946749.jpg" },
     { title: "الرياضة ٢", color: "#E5C38A", text: "#2b1d12", cover: "1798117988921.jpg" },
     { title: "جبر المصفوفات", color: "#4A7FB0", text: "#222222" , cover: "Screenshot_20261224_153746_Chrome.png" },
-    { title: "كتاب 10", color: "#4a4e69", text: "#ffffff" },
+    { title: "الرياضة ١", color: "#4a4e69", text: "#ffffff" },
     { title: "جبر المجرد", color: "#4A7FB0", text: "#222222", cover: "Untitled301_20261224154113.jpg" },
   ],
   [
-    { title: "كتاب 11", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "كتاب 12", color: "#582f0e", text: "#ffffff" },
-    { title: "كتاب 13", color: "#7f4f24", text: "#ffffff" },
-    { title: "كتاب 14", color: "#333d29", text: "#f4f4f6" },
-    { title: "كتاب 15", color: "#656d4a", text: "#ffffff" }
+    { title: "علم الرياضيات", color: "#9a8c98", text: "#1b1b1b" },
+    { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff" },
+    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff" },
+    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6" },
+    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff" }
   ],
   [
-    { title: "كتاب 16", color: "#7209b7", text: "#ffffff" },
-    { title: "كتاب 17", color: "#2b2d42", text: "#ffffff" },
-    { title: "كتاب 18", color: "#8d99ae", text: "#111111" },
-    { title: "كتاب 19", color: "#780000", text: "#ffffff" },
-    { title: "كتاب 20", color: "#003049", text: "#ffffff" }
+    { title: "", color: "#7209b7", text: "#ffffff" },
+    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff" },
+    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111" },
+    { title: "الجبر المجرد", color: "#780000", text: "#ffffff" },
+    { title: "الاحصاء", color: "#003049", text: "#ffffff" }
   ],
   [
-    { title: "كتاب 11", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "كتاب 12", color: "#582f0e", text: "#ffffff" },
-    { title: "كتاب 13", color: "#7f4f24", text: "#ffffff" },
-    { title: "كتاب 14", color: "#333d29", text: "#f4f4f6" },
-    { title: "كتاب 15", color: "#656d4a", text: "#ffffff" }
+    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b" },
+    { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff" },
+    { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff" },
+    { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6" },
+    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff" }
   ],
   [
-    { title: "كتاب 11", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "كتاب 12", color: "#582f0e", text: "#ffffff" },
-    { title: "كتاب 13", color: "#7f4f24", text: "#ffffff" },
-    { title: "كتاب 14", color: "#333d29", text: "#f4f4f6" },
-    { title: "كتاب 15", color: "#656d4a", text: "#ffffff" }
-  ]
+    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b" },
+    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff" }
+  ],
 ];
 
 const library = document.getElementById("library");
