@@ -4,7 +4,7 @@ const shelves = [
     { title: "الميكانيكا المتوسطة", color: "#c9aa6b", text: "#2c2214" },
     { title: "المدخل لطرق التدريس", color: "#6f8d9c", text: "#ffffff" },
     { title: "توبولوجيا الاعداد", color: "#4e7d65", text: "#f7f3e3" },
-    { title: "ABSTRACT ALGEBRA", color: "#5e3d28", text: "#ffffff" },
+    { title: "ABSTRACT ALGEBRA", color: "#c9aa6b", text: "#ffffff" },cover: "Screenshot_20261223_210932_Chrome.png" },
     { title: " الميكانيكا الهندسية", color: "#8c2f2b", text: "#ffffff" }
   ],
   [
