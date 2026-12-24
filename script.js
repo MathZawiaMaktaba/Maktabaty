@@ -1,4 +1,4 @@
-// عدّلي هنا أسماء الكتب ودرجات الألوان (5 رفوف × 5 كتب = 20 كتاب)
+// عدّلي هنا أسماء الكتب ودرجات الألوان (4 رفوف × 5 كتب = 20 كتاب)
 const shelves = [
   [
     { title: "الميكانيكا المتوسطة", color: "#c9aa6b", text: "#2c2214" ,cover: "https://github.com/MathZawiaMaktaba/Maktabaty/blob/99ed97e2523d9d31ffb916271e1556259699860d/Untitled223.jpg" },
@@ -28,12 +28,6 @@ const shelves = [
     { title: "كتاب 19", color: "#780000", text: "#ffffff" },
     { title: "كتاب 20", color: "#003049", text: "#ffffff" }
   ]
-  [
-    { title: "كتاب 21", color: "#9a8c98", text: "#1b1b1b" },
-    { title: "كتاب 22", color: "#582f0e", text: "#ffffff" },
-    { title: "كتاب 23", color: "#7f4f24", text: "#ffffff" },
-    { title: "كتاب 24", color: "#656d4a", text: "#ffffff" }
-  ],
 ];
 
 const library = document.getElementById("library");
