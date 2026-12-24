@@ -8,7 +8,7 @@ const shelves = [
     { title: " الميكانيكا الهندسية", color: "#8c2f2b", text: "#ffffff" ,cover: "Untitled221.jpg" },
   ],
   [
-    { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff" ,cover: "covers/book1.jpg" },
+    { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff" ,cover: "1798116946749.jpg" },
     { title: "كتاب 7", color: "#d4a373", text: "#2b1d12" },
     { title: "كتاب 8", color: "#6b705c", text: "#ffffff" },
     { title: "كتاب 9", color: "#a5a58d", text: "#222222" },
