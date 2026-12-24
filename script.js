@@ -4,7 +4,7 @@ const shelves = [
     { title: "الميكانيكا المتوسطة", color: "#c9aa6b", text: "#2c2214", cover: "Untitled223.jpg" },
     { title: "المدخل لطرق التدريس", color: "#6f8d9c", text: "#2c2214", cover: "Untitled222.jpg" },
     { title: "توبولوجيا الاعداد", color: "#4e7d65", text: "#ffff00", cover: "Untitled221.jpg" },
-    { title: "ABSTRACT ALGEBRA", color: "#F3E2C5", text: "#2c2214", cover: "Untitled301_20261224170047.jpg"", link:"https://www.scribd.com/document/928137814/Abstract-Algebra-Israel-N-Herstein-3rd-Ed-Upper-Saddle-River-N-J-New-Jersey-1996-Prentice-Hall-Inc-9780133745627-e0938e6464af8a0" },
+    { title: "ABSTRACT ALGEBRA", color: "#F3E2C5", text: "#2c2214", cover: "Untitled301_20261224170047.jpg" },
     { title: " الميكانيكا الهندسية", color: "#8c2f2b", text: "#ffffff", cover: "Untitled301_20261224172016.jpg" },
   ],
   [
@@ -15,7 +15,7 @@ const shelves = [
     { title: "جبر المجرد", color: "#4A7FB0", text: "#222222", cover: "Untitled301_20261224154113.jpg" },
   ],
   [
-    { title: "علم الرياضيات", color: "#EEEDE9", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg", link: "https://www.scribd.com/document/928137814/Abstract-Algebra-Israel-N-Herstein-3rd-Ed-Upper-Saddle-River-N-J-New-Jersey-1996-Prentice-Hall-Inc-9780133745627-e0938e6464af8a0"},
+    { title: "علم الرياضيات", color: "#EEEDE9", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg" },
     { title: "الرياضة الجزء الثاني", color: "#E6D29C", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
     { title: "الرياضة الجزء الاول", color: "#EDDFBA", text: "#ffffff", cover: "Untitled301_20261224213955.jpg" },
     { title: "مبادئ الرياضيات", color: "#000105", text: "#f4f4f6", cover: "Untitled301_20261224213936.jpg" },
@@ -54,18 +54,6 @@ shelves.forEach((books) => {
     const slot = document.createElement("div");
     slot.className = "slot";
     slot.innerHTML = `
-    let pressTimer;
-slot.addEventListener("touchstart", () => {
-  pressTimer = window.setTimeout(() => {
-    if (book.link) {
-      window.open(book.link, "_blank");
-    }
-  }, 500); // 500 مللي ثانية للضغطة المطولة
-});
-
-slot.addEventListener("touchend", () => {
-  clearTimeout(pressTimer);
-});
 
       <div class="book-3d">
         <div class="face front" style="background-color:${book.color};">
