@@ -29,7 +29,7 @@ const shelves = [
     { title: "تحليل حقيقي ", color: "#003049", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
   [
-    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
+    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224213625.jpg" },
     { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224213604.jpg" },
     { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff", cover: "Untitled301_20261224213545.jpg" },
     { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6", cover: "Untitled301_20261224213519.jpg" },
