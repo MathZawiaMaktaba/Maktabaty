@@ -19,14 +19,14 @@ const shelves = [
     { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
     { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff", cover: "Untitled301_20261224213955.jpg" },
     { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6", cover: "Untitled301_20261224213936.jpg" },
-    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff", cover: "Untitled223.jpg" }
+    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff", cover: "Untitled301_20261224213917.jpg" }
   ],
   [
-    { title: "الجبر الحديث", color: "#7209b7", text: "#ffffff", cover: "Untitled223.jpg" },
+    { title: "الاحصاء", color: "#7209b7", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled223.jpg" },
     { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled223.jpg" },
     { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled223.jpg" },
-    { title: "الاحصاء", color: "#003049", text: "#ffffff", cover: "Untitled223.jpg" }
+    { title: "تحليل حقيقي ", color: "#003049", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
   [
     { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
