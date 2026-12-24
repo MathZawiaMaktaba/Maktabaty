@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مكتبتي</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: #f6f7f9;
+      color: #1f2937;
+      line-height: 1.7;
+      padding: 24px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+    p.subtitle {
+      color: #4b5563;
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 18px;
+      background: #fafafa;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>مكتبتي</h1>
+    <p class="subtitle">مساحة مرتبة للكتب، الملخصات، والروابط المهمة.</p>
+
+    <section class="grid">
+      <article class="card">
+        <h2>قسم الكتب</h2>
+        <p>أضيفي هنا عناوين الكتب أو روابط ملفات PDF الخاصة بك.</p>
+      </article>
+      <article class="card">
+        <h2>الملخصات</h2>
+        <p>ملاحظات سريعة وأفكار رئيسية من قراءاتك.</p>
+      </article>
+      <article class="card">
+        <h2>روابط مفيدة</h2>
+        <p>مراجع أو صفحات تحبين الرجوع إليها باستمرار.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
