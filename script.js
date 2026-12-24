@@ -9,7 +9,7 @@ const shelves = [
   ],
   [
     { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff", cover: "https://raw.githubusercontent.com/MathZawiaMaktaba/Maktabaty/refs/heads/main/1798116946749.jpg" },
-    { title: "الرياضة ٢", color: "#E5C38A", text: "#2b1d12", cover: "https://github.com/MathZawiaMaktaba/Maktabaty/blob/main/1798117988921.jpg" },
+    { title: "الرياضة ٢", color: "#E5C38A", text: "#2b1d12", cover: "1798117988921.jpg" },
     { title: "جبر المصفوفات", color: "#6b705c", text: "#ffffff" },
     { title: "جبر المجرد", color: "#4A7FB0", text: "#222222", cover: "Untitled301_20261224154113.jpg" },
     { title: "كتاب 10", color: "#4a4e69", text: "#ffffff" }
