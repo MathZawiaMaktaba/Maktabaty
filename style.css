@@ -1,19 +1,9 @@
 :root {
-  --bg-color: #0e1015;
-  --text-main: #f4f4f6;
+  --bg: #0e1015;
   --book-w: 190px;
-  --book-h: 270px;
+  --book-h: 265px;
   --spine-w: 44px;
   --gap: 14px;
-}
-
-@media (max-width: 600px) {
-  :root {
-    --book-w: 135px;
-    --book-h: 195px;
-    --spine-w: 32px;
-    --gap: 8px;
-  }
 }
 
 * {
@@ -24,60 +14,52 @@
 }
 
 body {
-  background: radial-gradient(circle at top center, #1b1f29 0%, var(--bg-color) 75%);
-  color: var(--text-main);
+  background: radial-gradient(circle at top center, #1b1f29 0%, var(--bg) 75%);
   min-height: 100vh;
-  padding: 40px 16px 60px;
+  padding: 36px 16px 60px;
   overflow-x: hidden;
 }
 
-.library-container {
-  display: flex;
-  flex-direction: column;
-  gap: 55px;
+.library {
   max-width: 1100px;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
 }
 
-/* منطقة الرف الواحد ثلاثي الأبعاد */
-.shelf-viewport {
-  width: 100%;
-  height: calc(var(--book-h) + 60px);
+.shelf {
+  position: relative;
+  height: calc(var(--book-h) + 56px);
   display: flex;
   align-items: center;
   justify-content: center;
   perspective: 1600px;
-  position: relative;
-  user-select: none;
 }
 
-.bookshelf-track {
+.track {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: var(--gap);
   transform-style: preserve-3d;
-  position: relative;
-  padding-bottom: 14px;
 }
 
-/* خشبة الرف */
-.shelf-ledge {
+.ledge {
   position: absolute;
-  bottom: 12px;
+  bottom: 10px;
   left: 50%;
   transform: translateX(-50%);
   width: 92%;
-  max-width: 850px;
+  max-width: 860px;
   height: 14px;
   background: linear-gradient(180deg, #2b2f3a 0%, #15171d 100%);
   border-radius: 4px;
-  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.75);
   z-index: -1;
 }
 
-/* حاوية الكتاب الواحد */
-.book-slot {
+.slot {
   width: var(--spine-w);
   height: var(--book-h);
   position: relative;
@@ -86,13 +68,12 @@ body {
   cursor: pointer;
 }
 
-.book-slot.active {
+.slot.active {
   width: var(--book-w);
   margin: 0 16px;
   z-index: 10;
 }
 
-/* المجسم ثلاثي الأبعاد للكتاب */
 .book-3d {
   width: var(--book-w);
   height: var(--book-h);
@@ -104,39 +85,32 @@ body {
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.book-slot.active .book-3d {
+.slot.active .book-3d {
   transform: translateX(-50%) translateZ(40px) rotateY(0deg);
 }
 
-.book-face {
+.face {
   position: absolute;
   backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
   border-radius: 3px;
   overflow: hidden;
 }
 
-/* الغلاف الأمامي (بدون كتابة) */
-.book-front {
+.front {
   width: var(--book-w);
   height: var(--book-h);
   transform: translateZ(calc(var(--spine-w) / 2));
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
-  background-size: cover;
-  background-position: center;
-  border-right: 2px solid rgba(255, 255, 255, 0.15);
 }
 
-/* الغلاف الخلفي */
-.book-back {
+.back {
   width: var(--book-w);
   height: var(--book-h);
   transform: rotateY(180deg) translateZ(calc(var(--spine-w) / 2));
   background: #14161c;
 }
 
-/* كعب الكتاب (يظهر فيه الاسم فقط) */
-.book-spine {
+.spine {
   width: var(--spine-w);
   height: var(--book-h);
   left: calc((var(--book-w) - var(--spine-w)) / 2);
@@ -144,34 +118,34 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: inset -4px 0 10px rgba(0, 0, 0, 0.35), inset 3px 0 6px rgba(255, 255, 255, 0.12);
   padding: 12px 4px;
 }
 
-.book-spine-text {
+.spine-text {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.5px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   max-height: calc(var(--book-h) - 24px);
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
-/* حافة الصفحات */
-.book-pages {
+.pages {
   width: calc(var(--spine-w) - 2px);
   height: calc(var(--book-h) - 6px);
   top: 3px;
   left: calc((var(--book-w) - var(--spine-w)) / 2);
   transform: rotateY(90deg) translateZ(calc(var(--book-w) / 2 - 2px));
-  background: repeating-linear-gradient(
-    to right,
-    #ece8df,
-    #ece8df 2px,
-    #d8d2c5 3px
-  );
+  background: repeating-linear-gradient(to right, #ece8df, #ece8df 2px, #d8d2c5 3px);
+}
+
+@media (max-width: 600px) {
+  :root {
+    --book-w: 132px;
+    --book-h: 190px;
+    --spine-w: 32px;
+    --gap: 8px;
+  }
 }
