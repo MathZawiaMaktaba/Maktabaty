@@ -96,9 +96,18 @@ body {
   overflow: hidden;
 }
 
-.front {
+.front,
+.back {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: var(--book-w);
   height: var(--book-h);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.front {
   transform: translateZ(calc(var(--spine-w) / 2));
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
 }
@@ -113,8 +122,6 @@ body {
 }
 
 .back {
-  width: var(--book-w);
-  height: var(--book-h);
   transform: rotateY(180deg) translateZ(calc(var(--spine-w) / 2));
   background: #14161c;
 }
