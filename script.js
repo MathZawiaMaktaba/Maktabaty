@@ -36,8 +36,8 @@ const shelves = [
     { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff", cover: "Untitled301_20261224213723.jpg" }
   ],
   [
-    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled223.jpg" },
-    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff", cover: "Untitled223.jpg" }
+    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224213452.jpg" },
+    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224213425.jpg" }
   ],
 ];
 
