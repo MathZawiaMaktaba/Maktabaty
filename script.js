@@ -5,7 +5,7 @@ const shelves = [
     { title: "المدخل لطرق التدريس", color: "#6f8d9c", text: "#ffffff", cover: "Untitled222.jpg" },
     { title: "توبولوجيا الاعداد", color: "#4e7d65", text: "#f7f3e3", cover: "Untitled221.jpg" },
     { title: "ABSTRACT ALGEBRA", color: "#c9aa6b", text: "#ffffff", cover: "Screenshot_20261223_210932_Chrome.png" },
-    { title: " الميكانيكا الهندسية", color: "#8c2f2b", text: "#ffffff", cover: "Untitled221.jpg" },
+    { title: " الميكانيكا الهندسية", color: "#8c2f2b", text: "#ffffff", cover: "Screenshot_20261223_211351_Chrome.png" },
   ],
   [
     { title: " الدوال الخاصة", color: "#1B636A", text: "#ffffff", cover: "https://raw.githubusercontent.com/MathZawiaMaktaba/Maktabaty/refs/heads/main/1798116946749.jpg" },
