@@ -165,3 +165,17 @@ body {
     --gap: 8px;
   }
 }
+.top-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto 16px;
+}
+
+.hero-logo {
+  width: min(180px, 60vw);
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
