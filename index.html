@@ -3,31 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مكتبتي</title>
+  <title>رف الكتب ثلاثي الأبعاد | 3D Bookshelf</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <header>
-    <h1>مكتبتي</h1>
-    <p>اضغطي على أي كتاب لفتح الغلاف والتفاصيل</p>
+    <h1>رف الكتب ثلاثي الأبعاد</h1>
+    <p>اسحبي يميناً أو يساراً أو انقري على أي كتاب ليلتف ويُعرض غلافه في المنتصف</p>
   </header>
 
-  <!-- هنا رح تنبني الـ 4 رفوف تلقائياً -->
-  <main id="bookshelf" class="bookshelf"></main>
+  <main class="shelf-viewport" id="viewport">
+    <div class="bookshelf-track" id="track"></div>
+    <div class="shelf-ledge"></div>
+  </main>
 
-  <!-- نافذة عرض غلاف الكتاب عند الضغط عليه -->
-  <div id="bookModal" class="modal">
-    <div class="modal-content">
-      <button id="closeModal" class="close-btn">&times;</button>
-      <div id="modalCover" class="book-cover-preview">
-        <span id="modalShelf"></span>
-        <h2 id="modalTitle"></h2>
-        <p id="modalAuthor"></p>
-      </div>
-      <div class="modal-info">
-        <p id="modalDesc"></p>
-        <a id="modalLink" href="#" target="_blank" class="open-btn">فتح الكتاب</a>
+  <div>
+    <div class="info-panel" id="infoPanel">
+      <h2 id="activeTitle"></h2>
+      <p id="activeAuthor"></p>
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn">→ السابق</button>
+      <button id="openModalBtn" class="primary">رفع صور الأغلفة / إضافة كتاب</button>
+      <button id="nextBtn">التالي ←</button>
+    </div>
+  </div>
+
+  <!-- نافذة إدارة الصور والكتب -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3>
+        <span>رفع صور الأغلفة الخاصة بك</span>
+        <button id="closeModalBtn" style="padding:4px 10px;">إغلاق</button>
+      </h3>
+      <div id="uploadList"></div>
+
+      <div class="add-book-form">
+        <strong style="font-size:0.9rem;">إضافة كتاب جديد للرف:</strong>
+        <input type="text" id="newTitle" placeholder="عنوان الكتاب" />
+        <input type="text" id="newAuthor" placeholder="اسم المؤلف" />
+        <input type="color" id="newColor" value="#3d5a80" title="لون كعب الكتاب" style="height:38px; cursor:pointer;" />
+        <button id="addBookBtn" class="primary">إضافة للرف</button>
       </div>
     </div>
   </div>
