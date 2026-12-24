@@ -15,29 +15,29 @@ const shelves = [
     { title: "جبر المجرد", color: "#4A7FB0", text: "#222222", cover: "Untitled301_20261224154113.jpg" },
   ],
   [
-    { title: "علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg" },
-    { title: "الرياضة الجزء الثاني", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
-    { title: "الرياضة الجزء الاول", color: "#7f4f24", text: "#ffffff", cover: "Untitled301_20261224213955.jpg" },
-    { title: "مبادئ الرياضيات", color: "#333d29", text: "#f4f4f6", cover: "Untitled301_20261224213936.jpg" },
-    { title: "مبادئ الرياضيات (١)", color: "#656d4a", text: "#ffffff", cover: "Untitled301_20261224213917.jpg" }
+    { title: "علم الرياضيات", color: "#EEEDE9", text: "#1b1b1b", cover: "Untitled301_20261224214033.jpg" },
+    { title: "الرياضة الجزء الثاني", color: "#E6D29C", text: "#ffffff", cover: "Untitled301_20261224214012.jpg" },
+    { title: "الرياضة الجزء الاول", color: "#EDDFBA", text: "#ffffff", cover: "Untitled301_20261224213955.jpg" },
+    { title: "مبادئ الرياضيات", color: "#000105", text: "#f4f4f6", cover: "Untitled301_20261224213936.jpg" },
+    { title: "مبادئ الرياضيات (١)", color: "#60417A", text: "#ffffff", cover: "Untitled301_20261224213917.jpg" }
   ],
   [
-    { title: "الاحصاء", color: "#7209b7", text: "#ffffff", cover: "Untitled301_20261224213657.jpg" },
-    { title: "المعادلات التفاضلية التطبيقية", color: "#2b2d42", text: "#ffffff", cover: "Untitled301_20261224213841.jpg" },
-    { title: "متغيرات عشوائية", color: "#8d99ae", text: "#111111", cover: "Untitled301_20261224213815.jpg" },
-    { title: "الجبر المجرد", color: "#780000", text: "#ffffff", cover: "Untitled301_20261224213750.jpg" },
-    { title: "تحليل حقيقي ", color: "#003049", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
+    { title: "الاحصاء", color: "#E3E3E3", text: "#ffffff", cover: "Untitled301_20261224213657.jpg" },
+    { title: "المعادلات التفاضلية التطبيقية", color: "#8F8C80", text: "#ffffff", cover: "Untitled301_20261224213841.jpg" },
+    { title: "متغيرات عشوائية", color: "#DBCFD1", text: "#111111", cover: "Untitled301_20261224213815.jpg" },
+    { title: "الجبر المجرد", color: "F7F9F6", text: "#ffffff", cover: "Untitled301_20261224213750.jpg" },
+    { title: "تحليل حقيقي ", color: "#BE1D25", text: "#ffffff", cover: "Untitled301_20261224213900.jpg" }
   ],
   [
-    { title: "MATHEMATICAL", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224213625.jpg" },
-    { title: "Measurement & Instrumentation", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224213604.jpg" },
-    { title: "Modern Trigonometry Analysis and Applications", color: "#7f4f24", text: "#ffffff", cover: "Untitled301_20261224213545.jpg" },
-    { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#333d29", text: "#f4f4f6", cover: "Untitled301_20261224213519.jpg" },
-    { title: "NUMERICAL METHODS", color: "#656d4a", text: "#ffffff", cover: "Untitled301_20261224213723.jpg" }
+    { title: "MATHEMATICAL", color: "#9FA5BD", text: "#1b1b1b", cover: "Untitled301_20261224213625.jpg" },
+    { title: "Measurement & Instrumentation", color: "#9F0C26", text: "#ffffff", cover: "Untitled301_20261224213604.jpg" },
+    { title: "Modern Trigonometry Analysis and Applications", color: "#0B0100", text: "#ffffff", cover: "Untitled301_20261224213545.jpg" },
+    { title: "TECHNICAL MATHEMATICS WITH CALCULUS", color: "#7B96BE", text: "#f4f4f6", cover: "Untitled301_20261224213519.jpg" },
+    { title: "NUMERICAL METHODS", color: "#F7F9F6", text: "#ffffff", cover: "Untitled301_20261224213723.jpg" }
   ],
   [
-    { title: "الاساسيات في علم الرياضيات", color: "#9a8c98", text: "#1b1b1b", cover: "Untitled301_20261224213452.jpg" },
-    { title: "كتاب الرياضيات", color: "#582f0e", text: "#ffffff", cover: "Untitled301_20261224213425.jpg" }
+    { title: "الاساسيات في علم الرياضيات", color: "#0770A9", text: "#1b1b1b", cover: "Untitled301_20261224213452.jpg" },
+    { title: "كتاب الرياضيات", color: "#BA9165", text: "#ffffff", cover: "Untitled301_20261224213425.jpg" }
   ],
 ];
 
