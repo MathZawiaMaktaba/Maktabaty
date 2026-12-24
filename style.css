@@ -17,6 +17,7 @@ body {
   background-color: #D8B98B;
   min-height: 100%;
   overflow-x: hidden;
+  padding: 10px 16px 60px;
 }
 
 .library {
