@@ -27,6 +27,20 @@ const shelves = [
     { title: "كتاب 18", color: "#8d99ae", text: "#111111" },
     { title: "كتاب 19", color: "#780000", text: "#ffffff" },
     { title: "كتاب 20", color: "#003049", text: "#ffffff" }
+  ],
+  [
+    { title: "كتاب 11", color: "#9a8c98", text: "#1b1b1b" },
+    { title: "كتاب 12", color: "#582f0e", text: "#ffffff" },
+    { title: "كتاب 13", color: "#7f4f24", text: "#ffffff" },
+    { title: "كتاب 14", color: "#333d29", text: "#f4f4f6" },
+    { title: "كتاب 15", color: "#656d4a", text: "#ffffff" }
+  ],
+  [
+    { title: "كتاب 11", color: "#9a8c98", text: "#1b1b1b" },
+    { title: "كتاب 12", color: "#582f0e", text: "#ffffff" },
+    { title: "كتاب 13", color: "#7f4f24", text: "#ffffff" },
+    { title: "كتاب 14", color: "#333d29", text: "#f4f4f6" },
+    { title: "كتاب 15", color: "#656d4a", text: "#ffffff" }
   ]
 ];
 
