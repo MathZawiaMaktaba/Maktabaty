@@ -51,6 +51,15 @@ body {
   gap: 56px;
 }
 
+.main-logo {
+  display: block;
+  margin: 16px auto 24px;
+  width: min(92vw, 420px);
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+
 .shelf {
   position: relative;
   height: calc(var(--book-h) + 56px);
